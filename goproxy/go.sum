@@ -1,0 +1,8 @@
+github.com/aofei/backoff v1.2.0 h1:wLdRCtzpfnEpyFDgtqcZ/Up8S/bqk5EbONkftnvHvsY=
+github.com/aofei/backoff v1.2.0/go.mod h1:IHCkMdd5vGP6dcDHD+uLn6lVuBw7+rKYaS7e7QIQwYA=
+github.com/goproxy/goproxy v0.27.0 h1:jskpP0u9yn9AKSPXMOLFtyAgfOw3r7Bx90CfWlOzRP4=
+github.com/goproxy/goproxy v0.27.0/go.mod h1:fiQHdzwiCbmjnq/QJyUwmu0LkKci9duozzZYSdMk8lA=
+golang.org/x/mod v0.42.0 h1:ICeL3t2L30ljSPHHxDnR4fqVcBt/zR2zJAb9juavmQg=
+golang.org/x/mod v0.42.0/go.mod h1:u5fzIrRInkL8MaO1cbRkUHT64v303YIT5KEqpNr7jRs=
+golang.org/x/tools v0.51.0 h1:k4Xc/1Om9jwkBJBo4NVLMSARBoWtK10mx+W5BnXCeAI=
+golang.org/x/tools v0.51.0/go.mod h1:9eEncMayCV6zRMGhR5eZEC2iBx98qWcF1HZ9Z7wJOoA=
